@@ -101,7 +101,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/group-friends-having-fun-white-party-with-drinks-by-pool_23-2149485991.jpg",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-face-massage-mirror-with-gua-sha_23-2149349077.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/woman-face-massage-mirror-with-gua-sha_23-2149349077.jpg?_wi=1"
       imageAlt="luxurious tanning studio interior"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -170,7 +170,7 @@ export default function LandingPage() {
           title: "Servicefokus",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/two-female-friends-relaxing-spa-holding-cocktails_1157-49807.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/two-female-friends-relaxing-spa-holding-cocktails_1157-49807.jpg?_wi=1"
       imageAlt="professional tanning salon consultation"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -260,7 +260,7 @@ export default function LandingPage() {
           button: {
             text: "Jetzt wählen",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-face-massage-mirror-with-gua-sha_23-2149349077.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-face-massage-mirror-with-gua-sha_23-2149349077.jpg?_wi=2",
           imageAlt: "Still life of spa",
         },
         {
@@ -276,7 +276,7 @@ export default function LandingPage() {
           button: {
             text: "Jetzt starten",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/two-female-friends-relaxing-spa-holding-cocktails_1157-49807.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/two-female-friends-relaxing-spa-holding-cocktails_1157-49807.jpg?_wi=2",
           imageAlt: "Still life of spa",
         },
       ]}
